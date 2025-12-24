@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ณัชณาบิวตี้ (Natchana Beauty) - บริการทำผม แต่งหน้า ทำเล็บ ครบวงจร</title>
+    <meta name="description" content="ร้านเสริมสวย ณัชณาบิวตี้ บริการตัดผม ยืดผม ทำสี สปาผม ทำเล็บเจล และนวดหน้า ขัดหน้า โดยช่างมืออาชีพ เพชรบุรี">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Link to CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">
+            <i class="fa-solid fa-scissors"></i> ณัชณาบิวตี้
+        </a>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <nav>
+            <ul id="nav-list">
+                <li><a href="#about" class="nav-link">เกี่ยวกับเรา</a></li>
+                <li><a href="#services" class="nav-link">บริการ</a></li>
+                <li><a href="#gallery" class="nav-link">ผลงาน</a></li>
+                <li><a href="#reviews" class="nav-link">รีวิว</a></li>
+                <li><a href="#contact" class="btn book-btn" style="margin-left: 10px; color: white;">จองคิวเลย</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>สรรสร้างความงาม<br>ในสไตล์ที่เป็นคุณ</h1>
+        <p>บริการครบวงจร ตัดผม ยืดสี สปา และทำเล็บ</p>
+        <div>
+            <a href="#services" class="btn nav-link">ดูราคาบริการ</a>
+            <a href="#contact" class="btn outline book-btn">นัดหมายทันที</a>
+        </div>
+    </section>
+
+    <section id="about">
+        <div class="container">
+            <h2>ยินดีต้อนรับสู่ ณัชณาบิวตี้</h2>
+            <div class="about-content">
+                <p>
+                    ที่ <strong>ณัชณาบิวตี้ (Natchana Beauty)</strong> เราพร้อมดูแลคุณตั้งแต่ศีรษะจรดปลายเท้า ด้วยบริการที่หลากหลายทั้งการออกแบบทรงผม ทำสี ยืดผม ดูแลผิวหน้า และบริการทำเล็บครบวงจร
+                </p>
+                <p>
+                    เราใส่ใจในทุกรายละเอียดและเลือกใช้ผลิตภัณฑ์คุณภาพ เพื่อให้คุณมั่นใจได้ว่าจะได้รับความสวยและความผ่อนคลายกลับไปทุกครั้งที่มาเยือน ร้านตั้งอยู่ในอำเภอบ้านลาด เพชรบุรี พร้อมต้อนรับทุกท่านด้วยความเป็นกันเอง
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>อัตราค่าบริการ</h2>
+            <div class="service-cards">
+                
+                <!-- Card 1: Hair Services -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1634449571010-02389ed0f9b0?q=80&w=500&auto=format&fit=crop" alt="บริการทำผม" class="card-header-img">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-scissors"></i> บริการดูแลเส้นผม</h3>
+                        <ul class="price-list">
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ออกแบบทรงผม</span>
+                                    <span class="price">100.-</span>
+                                </div>
+                                <span class="note">* ตัดที่ร้านไม่คิดเงินค่าออกแบบ</span>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ตัดผม</span>
+                                    <span class="price">50-200.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สระไดร์ (ผมสั้น)</span>
+                                    <span class="price">70.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สระไดร์ (ผมยาว)</span>
+                                    <span class="price">100-150.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ตัด-ไดร์-ซอย</span>
+                                    <span class="price">250.-</span>
+                                </div>
+                            </li>
+                            <!-- รายการแก้ไข: สระหนีบ (ผมสั้น) -->
+                             <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สระหนีบ (ผมสั้น)</span>
+                                    <span class="price">80.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สระโกรก</span>
+                                    <span class="price">250.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">หนีบผมอย่างเดียว</span>
+                                    <span class="price">50-100.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ยืดผม</span>
+                                    <span class="price">799.-</span>
+                                </div>
+                            </li>
+                             <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ไฮไลท์สีผมแฟชั่น</span>
+                                    <span class="price">1,500.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">เคลือบเงาผม</span>
+                                    <span class="price">399.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สปาผม</span>
+                                    <span class="price">399.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">อบไอน้ำ</span>
+                                    <span class="price">200.-</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 2: Nail Services -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=500&auto=format&fit=crop" alt="บริการทำเล็บ" class="card-header-img">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-hand-sparkles"></i> บริการเล็บ</h3>
+                         <ul class="price-list">
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ทาสีเล็บ (ธรรมดา)</span>
+                                    <span class="price">150.-</span>
+                                </div>
+                            </li>
+                             <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ทาสีเล็บ (เจล)</span>
+                                    <span class="price">200.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">เพ้นท์เล็บ</span>
+                                    <span class="price">399.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ต่อเล็บ PVC</span>
+                                    <span class="price">150.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ตัดหนังมือ, เท้า</span>
+                                    <span class="price">150.-</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Card 3: Face & Makeup -->
+                <div class="card">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=500&auto=format&fit=crop" alt="แต่งหน้าและนวดหน้า" class="card-header-img">
+                    <div class="card-content">
+                        <h3><i class="fa-solid fa-face-smile"></i> ผิวหน้า & แต่งหน้า</h3>
+                         <ul class="price-list">
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">แต่งหน้า</span>
+                                    <span class="price">300.-</span>
+                                </div>
+                                <span class="note">* ไม่รวมทำผม</span>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ขัดหน้า-นวดหน้า (ธรรมดา)</span>
+                                    <span class="price">399.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">ขัดหน้า-นวดหน้า (สมุนไพร)</span>
+                                    <span class="price">499.-</span>
+                                </div>
+                            </li>
+                             <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สปาหน้า</span>
+                                    <span class="price">399.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">สักคิ้ว</span>
+                                    <span class="price">2,000.-</span>
+                                </div>
+                            </li>
+                            <li class="price-item">
+                                <div class="price-row">
+                                    <span class="name">แก้คิ้ว</span>
+                                    <span class="price">2,000.-</span>
+                                </div>
+                            </li>
+                        </ul>
+                        <div class="price-note">
+                            * ราคาข้างต้นเป็นราคาเริ่มต้นโดยประมาณ <br>อาจมีการเปลี่ยนแปลงตามความยาวผมหรือรายละเอียดงาน
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <div class="container">
+            <h2>ผลงานและสไตล์ของเรา</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?q=80&w=600&auto=format&fit=crop" alt="ทรงผม 1">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1580618672591-eb180b1a973f?q=80&w=600&auto=format&fit=crop" alt="ทรงผม 2">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?q=80&w=600&auto=format&fit=crop" alt="ทำเล็บ">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1457972729786-0411a3b2b626?q=80&w=600&auto=format&fit=crop" alt="แต่งหน้า 1">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?q=80&w=600&auto=format&fit=crop" alt="นวดหน้า">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1620331311520-246422fd82f9?q=80&w=600&auto=format&fit=crop" alt="ทำสีผม">
+                    <div class="overlay"><i class="fa-solid fa-magnifying-glass-plus"></i></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews">
+        <div class="container">
+            <div class="review-section-header">
+                <h2>เสียงตอบรับจากลูกค้า</h2>
+                <p>ความคิดเห็นจากลูกค้าที่มาใช้บริการจริง</p>
+                <button id="toggle-review-btn" class="btn">เขียนรีวิวของคุณ</button>
+            </div>
+
+            <!-- Review Form (Hidden by default) -->
+            <div id="review-form" class="review-form-container">
+                <h3><i class="fa-regular fa-pen-to-square"></i> แบ่งปันความประทับใจ</h3>
+                <form id="add-review-form">
+                    <div class="form-group">
+                        <label>คะแนนความพึงพอใจ</label>
+                        <div class="rating-input" id="rating-input">
+                            <i class="fa-solid fa-star" data-value="1"></i>
+                            <i class="fa-solid fa-star" data-value="2"></i>
+                            <i class="fa-solid fa-star" data-value="3"></i>
+                            <i class="fa-solid fa-star" data-value="4"></i>
+                            <i class="fa-solid fa-star" data-value="5"></i>
+                        </div>
+                        <input type="hidden" id="rating-value" value="5">
+                    </div>
+                    <div class="form-group">
+                        <label for="review-name">ชื่อของคุณ</label>
+                        <input type="text" id="review-name" class="form-control" placeholder="ระบุชื่อเล่นหรือชื่อจริง" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="review-comment">ความคิดเห็น</label>
+                        <textarea id="review-comment" class="form-control" rows="3" placeholder="บอกเล่าความประทับใจ..." required></textarea>
+                    </div>
+                    <div style="display: flex; gap: 10px; justify-content: center;">
+                        <button type="button" id="cancel-review" class="btn outline">ยกเลิก</button>
+                        <button type="submit" class="btn">ส่งรีวิว</button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Dynamic Reviews Container -->
+            <div id="dynamic-reviews" class="review-grid">
+                <!-- Reviews will appear here via JS -->
+            </div>
+
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h2>ติดต่อเรา</h2>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>089-099-4435</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-brands fa-line"></i>
+                        <span>0890994435</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>215 หมู่ที่ 5 ตำบลไร่สะท้อน<br>อำเภอบ้านลาด เพชรบุรี 76150</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fa-solid fa-clock"></i>
+                        <span>เปิดทุกวัน จันทร์ - อาทิตย์<br>เวลา 09:00 - 20:00 น.</span>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1CijcX56kC/" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                        <!-- เพิ่มลิงก์ TikTok -->
+                        <a href="https://www.tiktok.com/@natchana0810?_r=1&_t=ZS-91idWAsIr92" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+
+                    <div style="margin-top: 30px;">
+                        <a href="https://share.google/6x71GgV4DKKgO6k0J" target="_blank" class="btn">
+                            <i class="fa-solid fa-map-location-dot"></i> ดูแผนที่ร้าน (Google Maps)
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-map">
+                   <a href="https://maps.app.goo.gl/1dJd1esi4xcWjPkk8" target="_blank">
+                       <div style="background-color: #444; width: 100%; height: 100%; min-height: 300px; display: flex; justify-content: center; align-items: center; border-radius: 10px; color: #aaa; flex-direction: column;">
+                           <i class="fa-solid fa-map-location-dot" style="font-size: 3rem; margin-bottom: 15px;"></i>
+                           <p>คลิกเพื่อเปิด Google Maps</p>
+                       </div>
+                   </a>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2025 ณัชณาบิวตี้ (Natchana Beauty). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="lightbox" class="lightbox">
+        <span class="close">×</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <!-- Link to JS -->
+    <script type="module" src="script.js"></script>
+</body>
+</html>
+
